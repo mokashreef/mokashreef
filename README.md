@@ -68,7 +68,7 @@ mindset: Long-term thinker | Always learning
 - 🔭 &nbsp; **Currently building** — [Code Elta6ur](https://code-elta6ur.com), an Arabic programming platform, and client products at [the agency](https://code-elta6ur.net)
 - 🧠 &nbsp; **Passionate about** — AI, Automation & Developer Tools
 - 🏗️ &nbsp; **Focused on** — Scalable software architecture
-- 💡 &nbsp; **Philosophy** — Turn ideas into real, impactful products
+- &nbsp; **Philosophy** — Turn ideas into real, impactful products
 - ⚡ &nbsp; **Fun fact** — I think in systems, not just code
 
 </td>
@@ -103,7 +103,7 @@ const mohammad = {
 
 <div align="center">
 
-## 🚀 &nbsp; Mission
+## &nbsp; Mission
 
 <br>
 
@@ -142,7 +142,7 @@ const mohammad = {
 </details>
 
 <details open>
-<summary><b>🎨 &nbsp; Frontend</b></summary>
+<summary><b>&nbsp; Frontend</b></summary>
 <br>
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -154,7 +154,7 @@ const mohammad = {
 </details>
 
 <details open>
-<summary><b>⚙️ &nbsp; Backend & Platforms</b></summary>
+<summary><b>&nbsp; Backend & Platforms</b></summary>
 <br>
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -229,14 +229,14 @@ const mohammad = {
 <br>
 
 ```mermaid
-graph LR
-    A["💡 Ideation"] --> B["📐 Architecture"]
-    B --> C["🎨 UI/UX Design"]
-    C --> D["⚙️ Development"]
-    D --> E["🧪 Testing"]
-    E --> F["🚀 Deployment"]
-    F --> G["📈 Monitoring"]
-    G --> H["🔄 Iteration"]
+flowchart LR
+    A["Ideation"] --> B["Architecture"]
+    B --> C["UI/UX Design"]
+    C --> D["Development"]
+    D --> E["Testing"]
+    E --> F["Deployment"]
+    F --> G["Monitoring"]
+    G --> H["Iteration"]
     H --> A
 
     style A fill:#0D6EFD,stroke:#38BDF8,color:#fff
@@ -362,7 +362,7 @@ Commercial WordPress plugin: AI article generation & scheduling with your own AP
 
 <div align="center">
 
-## 📈 &nbsp; GitHub Analytics
+## &nbsp; GitHub Analytics
 
 <br>
 
